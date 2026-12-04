@@ -1,0 +1,23 @@
+export type LiveryId = 'kartikeya' | 'indra' | 'agni' | 'surya' | 'shiva' | 'vishnu' | 'hanuman' | 'durga' | 'kali' | 'ganesha' | 'varuna' | 'krishna'
+
+export type Livery = {
+  id: LiveryId; deity: string; domain: string; palette: readonly [string, string, string?];
+  motif: string; tail: string; mantra: string; transliteration: string; meaning: string;
+}
+
+export const liveries: readonly Livery[] = [
+  { id: 'kartikeya', deity: 'Kartikeya (Murugan)', domain: 'God of war', palette: ['#0E7C7B', '#1B4B9B', '#F5C542'], motif: 'A golden Vel spear follows the centerline, framed by feather-shaped bands.', tail: 'A peacock feather’s eye honors Murugan’s vahana.', mantra: 'ॐ स्कन्दाय नमः', transliteration: 'Oṃ Skandāya namaḥ', meaning: 'Salutations to Skanda, another name for Kartikeya.' },
+  { id: 'indra', deity: 'Indra', domain: 'King of the devas, storms', palette: ['#2B3A8F', '#FFC93C'], motif: 'Angular thunderbolt chevrons cross the fuselage in alternating arcs.', tail: 'A compact, double-ended vajra.', mantra: 'ॐ इन्द्राय नमः', transliteration: 'Oṃ Indrāya namaḥ', meaning: 'Salutations to Indra, lord of storms.' },
+  { id: 'agni', deity: 'Agni', domain: 'Fire', palette: ['#D7263D', '#FF7A1A', '#1A1A1A'], motif: 'Crimson at the nose passes through orange to charcoal at the tail, with layered flame tongues.', tail: 'Three ascending tongues of flame.', mantra: 'ॐ अग्नये नमः', transliteration: 'Oṃ Agnaye namaḥ', meaning: 'Salutations to Agni, the deity of fire.' },
+  { id: 'surya', deity: 'Surya', domain: 'The sun', palette: ['#E34234', '#FFB020'], motif: 'Seven rays spread across the wings, recalling the seven horses of Surya’s chariot.', tail: 'A small rising-sun roundel.', mantra: 'ॐ सूर्याय नमः', transliteration: 'Oṃ Sūryāya namaḥ', meaning: 'Salutations to Surya, the sun deity.' },
+  { id: 'shiva', deity: 'Shiva', domain: 'Transformation', palette: ['#C9D1D9', '#1E2A5A'], motif: 'An indigo crescent sits near the intake against cool silver panels.', tail: 'An upright trishula with three curved prongs.', mantra: 'ॐ नमः शिवाय', transliteration: 'Oṃ namaḥ Śivāya', meaning: 'Salutations to Shiva.' },
+  { id: 'vishnu', deity: 'Vishnu', domain: 'Preservation', palette: ['#123C8C', '#F5C542'], motif: 'A sixteen-spoke Sudarshana chakra spans the fuselage.', tail: 'A paired concentric-ring mark echoes the chakra.', mantra: 'ॐ नमो नारायणाय', transliteration: 'Oṃ namo Nārāyaṇāya', meaning: 'Salutations to Narayana, a name of Vishnu.' },
+  { id: 'hanuman', deity: 'Hanuman', domain: 'Strength and devotion', palette: ['#FF9933', '#E23D28', '#F2C14E'], motif: 'A saffron spine stripe meets a stylized golden gada.', tail: 'The gada’s fluted head and tapered handle.', mantra: 'ॐ हनुमते नमः', transliteration: 'Oṃ Hanumate namaḥ', meaning: 'Salutations to Hanuman.' },
+  { id: 'durga', deity: 'Durga', domain: 'Warrior goddess', palette: ['#C1121F', '#FFD166'], motif: 'Paired tridents point along the wing edges.', tail: 'A lion in profile honors Durga’s vahana.', mantra: 'ॐ दुं दुर्गायै नमः', transliteration: 'Oṃ duṃ Durgāyai namaḥ', meaning: 'An invocation and salutation to Durga.' },
+  { id: 'kali', deity: 'Kali', domain: 'Time and dissolution', palette: ['#0B0B12', '#E0115F', '#C9D1D9'], motif: 'A repeating flame garland traces the panel borders on a near-black ground.', tail: 'A silver crescent blade emblem.', mantra: 'ॐ क्रीं कालिकायै नमः', transliteration: 'Oṃ krīṃ Kālikāyai namaḥ', meaning: 'An invocation and salutation to Kalika, a form of Kali.' },
+  { id: 'ganesha', deity: 'Ganesha', domain: 'Remover of obstacles', palette: ['#E85D2A', '#F2C14E', '#FFF3E0'], motif: 'Hand-drawn Om calligraphy rests over overlapping geometric lotus petals.', tail: 'An eight-petal lotus drawn in fine lines.', mantra: 'ॐ गं गणपतये नमः', transliteration: 'Oṃ gaṃ gaṇapataye namaḥ', meaning: 'An invocation and salutation to Ganapati, a name of Ganesha.' },
+  { id: 'varuna', deity: 'Varuna', domain: 'Sky and waters', palette: ['#0F6E6E', '#35C4C8', '#E8F1FF'], motif: 'Overlapping wave scales and seafoam lines suggest flowing water.', tail: 'A sweeping makara profile, Varuna’s aquatic vahana.', mantra: 'ॐ वरुणाय नमः', transliteration: 'Oṃ Varuṇāya namaḥ', meaning: 'Salutations to Varuna, lord of the waters.' },
+  { id: 'krishna', deity: 'Krishna', domain: 'Divine statesman and guide', palette: ['#1B6CA8', '#2E8B57', '#F7D154'], motif: 'A peacock-feather eye sits across blue-green paint, with a flute line along the spine.', tail: 'A single peacock feather with a gold-edged eye.', mantra: 'ॐ कृष्णाय नमः', transliteration: 'Oṃ Kṛṣṇāya namaḥ', meaning: 'Salutations to Krishna.' },
+]
+
+export const liveryById = new Map(liveries.map((livery) => [livery.id, livery]))
